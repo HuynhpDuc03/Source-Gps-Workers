@@ -1,0 +1,10 @@
+﻿{
+  "profiles": {
+    "AdagpsWorkers": {
+      "commandName": "Project",
+      "environmentVariables": {
+        "DOTNET_ENVIRONMENT": "Development"
+      }
+    }
+  }
+}

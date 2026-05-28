@@ -1,0 +1,128 @@
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\appsettings.Development.json
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\appsettings.json
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\AdagpsWorkers.exe
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\AdagpsWorkers.deps.json
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\AdagpsWorkers.runtimeconfig.json
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\AdagpsWorkers.dll
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\AdagpsWorkers.pdb
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Dapper.dll
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Microsoft.Extensions.Configuration.dll
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Microsoft.Extensions.Configuration.Binder.dll
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Microsoft.Extensions.Configuration.CommandLine.dll
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Microsoft.Extensions.Configuration.FileExtensions.dll
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Microsoft.Extensions.Configuration.Json.dll
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Microsoft.Extensions.Configuration.UserSecrets.dll
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Microsoft.Extensions.FileProviders.Physical.dll
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Microsoft.Extensions.FileSystemGlobbing.dll
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Microsoft.Extensions.Hosting.dll
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Microsoft.Extensions.Hosting.Abstractions.dll
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Microsoft.Extensions.Hosting.WindowsServices.dll
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Microsoft.Extensions.Http.dll
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Microsoft.Extensions.Logging.dll
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Microsoft.Extensions.Logging.Configuration.dll
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Microsoft.Extensions.Logging.Console.dll
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Microsoft.Extensions.Logging.Debug.dll
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Microsoft.Extensions.Logging.EventLog.dll
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Microsoft.Extensions.Logging.EventSource.dll
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Microsoft.Extensions.Options.dll
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Microsoft.Extensions.Primitives.dll
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\NCrontab.dll
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Newtonsoft.Json.dll
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Serilog.dll
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Serilog.Extensions.Hosting.dll
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Serilog.Extensions.Logging.dll
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Serilog.Sinks.Console.dll
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Serilog.Sinks.File.dll
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\System.Data.SqlClient.dll
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\System.Diagnostics.EventLog.dll
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\System.ServiceProcess.ServiceController.dll
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\runtimes\win-arm64\native\sni.dll
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\runtimes\win-x64\native\sni.dll
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\runtimes\win-x86\native\sni.dll
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\runtimes\win\lib\net7.0\System.Diagnostics.EventLog.Messages.dll
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\runtimes\win\lib\net7.0\System.Diagnostics.EventLog.dll
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\runtimes\win\lib\net7.0\System.ServiceProcess.ServiceController.dll
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\obj\Release\net7.0\AdagpsWorkers.csproj.AssemblyReference.cache
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\obj\Release\net7.0\AdagpsWorkers.GeneratedMSBuildEditorConfig.editorconfig
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\obj\Release\net7.0\AdagpsWorkers.AssemblyInfoInputs.cache
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\obj\Release\net7.0\AdagpsWorkers.AssemblyInfo.cs
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\obj\Release\net7.0\AdagpsWorkers.csproj.CoreCompileInputs.cache
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\obj\Release\net7.0\AdagpsWo.9D5E9563.Up2Date
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\obj\Release\net7.0\AdagpsWorkers.dll
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\obj\Release\net7.0\refint\AdagpsWorkers.dll
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\obj\Release\net7.0\AdagpsWorkers.pdb
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\obj\Release\net7.0\AdagpsWorkers.genruntimeconfig.cache
+D:\Source Code\TMS\Api Admin\AdagpsWorkers\KTG DEV GPS\AdagpsWorkers\AdagpsWorkers\obj\Release\net7.0\ref\AdagpsWorkers.dll
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\appsettings.Development.json
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\appsettings.json
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\AdagpsWorkers.exe
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\AdagpsWorkers.deps.json
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\AdagpsWorkers.runtimeconfig.json
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\AdagpsWorkers.dll
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\AdagpsWorkers.pdb
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Dapper.dll
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Microsoft.Extensions.Configuration.dll
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Microsoft.Extensions.Configuration.Binder.dll
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Microsoft.Extensions.Configuration.CommandLine.dll
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Microsoft.Extensions.Configuration.FileExtensions.dll
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Microsoft.Extensions.Configuration.Json.dll
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Microsoft.Extensions.Configuration.UserSecrets.dll
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Microsoft.Extensions.DependencyInjection.dll
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Microsoft.Extensions.FileProviders.Physical.dll
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Microsoft.Extensions.FileSystemGlobbing.dll
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Microsoft.Extensions.Hosting.dll
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Microsoft.Extensions.Hosting.Abstractions.dll
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Microsoft.Extensions.Hosting.WindowsServices.dll
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Microsoft.Extensions.Http.dll
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Microsoft.Extensions.Logging.dll
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Microsoft.Extensions.Logging.Configuration.dll
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Microsoft.Extensions.Logging.Console.dll
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Microsoft.Extensions.Logging.Debug.dll
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Microsoft.Extensions.Logging.EventLog.dll
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Microsoft.Extensions.Logging.EventSource.dll
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Microsoft.Extensions.Options.dll
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Microsoft.Extensions.Primitives.dll
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\NCrontab.dll
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Newtonsoft.Json.dll
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Serilog.dll
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Serilog.Extensions.Hosting.dll
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Serilog.Extensions.Logging.dll
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Serilog.Sinks.Console.dll
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\Serilog.Sinks.File.dll
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\System.Data.SqlClient.dll
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\System.Diagnostics.EventLog.dll
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\System.ServiceProcess.ServiceController.dll
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\runtimes\win-arm64\native\sni.dll
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\runtimes\win-x64\native\sni.dll
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\runtimes\win-x86\native\sni.dll
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\runtimes\win\lib\net7.0\System.Diagnostics.EventLog.Messages.dll
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\runtimes\win\lib\net7.0\System.Diagnostics.EventLog.dll
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\bin\Release\net7.0\runtimes\win\lib\net7.0\System.ServiceProcess.ServiceController.dll
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\obj\Release\net7.0\AdagpsWorkers.csproj.AssemblyReference.cache
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\obj\Release\net7.0\AdagpsWorkers.GeneratedMSBuildEditorConfig.editorconfig
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\obj\Release\net7.0\AdagpsWorkers.AssemblyInfoInputs.cache
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\obj\Release\net7.0\AdagpsWorkers.AssemblyInfo.cs
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\obj\Release\net7.0\AdagpsWorkers.csproj.CoreCompileInputs.cache
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\obj\Release\net7.0\AdagpsWo.9D5E9563.Up2Date
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\obj\Release\net7.0\AdagpsWorkers.dll
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\obj\Release\net7.0\refint\AdagpsWorkers.dll
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\obj\Release\net7.0\AdagpsWorkers.pdb
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\obj\Release\net7.0\AdagpsWorkers.genruntimeconfig.cache
+D:\WorkSpace\KTG-AdagpsWorkers\AdagpsWorkers\AdagpsWorkers\obj\Release\net7.0\ref\AdagpsWorkers.dll
